@@ -1,0 +1,39 @@
+# Data files
+data/raw/*
+data/processed/*
+*.csv
+*.json
+*.pkl
+
+# Instaloader session files
+session-*
+
+# Model files
+models/*.pkl
+models/*.h5
+models/*.pt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Results and plots
+results/*.png
+results/*.pdf
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
